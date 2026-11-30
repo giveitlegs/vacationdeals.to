@@ -1,0 +1,18 @@
+{
+  "_comment": "Pinterest board registry for @myvacationdeals (Blotato account 11820). Created 2026-11-30 via browser automation. Board IDs are the Pinterest board IDs returned by blotato_list_pinterest_boards(11820) and are required as `boardId` for blotato_create_post. Re-fetch anytime with that call. utm_campaign is the uniform per-board campaign token (utm_source=pinterest, utm_medium=social). lander_targets = the EXISTING optimized pages pins on this board link to (no new landers).",
+  "account": { "blotato_account_id": "11820", "platform": "pinterest", "username": "myvacationdeals", "type": "personal" },
+  "boards": [
+    { "id": "232287361969973877", "name": "Cancún & Riviera Maya Vacation Deals", "slug": "cancún-riviera-maya-vacation-deals", "wave": 1, "utm_campaign": "pin-cancun", "lander_targets": ["/cancun", "/cancun-all-inclusive", "/cancun-honeymoon"] },
+    { "id": "232287361969973893", "name": "Orlando & Disney-Area Vacation Deals", "slug": "orlando-disney-area-vacation-deals", "wave": 1, "utm_campaign": "pin-orlando", "lander_targets": ["/orlando", "/orlando-for-families", "/orlando-near-disney"] },
+    { "id": "232287361969973901", "name": "Las Vegas Getaway Deals", "slug": "las-vegas-getaway-deals", "wave": 1, "utm_campaign": "pin-las-vegas", "lander_targets": ["/las-vegas", "/las-vegas-under-99"] },
+    { "id": "232287361969973906", "name": "Cheap All-Inclusive Vacation Deals", "slug": "cheap-all-inclusive-vacation-deals", "wave": 1, "utm_campaign": "pin-all-inclusive", "lander_targets": ["/all-inclusive-vacation-deals", "/cancun-all-inclusive"] },
+    { "id": "232287361969973909", "name": "Retro Travel Posters (Vacation Deals)", "slug": "retro-travel-posters-vacation-deals", "wave": 1, "utm_campaign": "pin-retro", "lander_targets": ["MIRROR: every pin also saved here"] },
+    { "id": "232287361969973910", "name": "Smoky Mountains & Gatlinburg Cabin Getaways", "slug": "smoky-mountains-gatlinburg-cabin-getaways", "wave": 3, "utm_campaign": "pin-gatlinburg", "lander_targets": ["/gatlinburg", "/gatlinburg-with-waterpark"] },
+    { "id": "232287361969973916", "name": "Myrtle Beach & Grand Strand Deals", "slug": "myrtle-beach-grand-strand-deals", "wave": 3, "utm_campaign": "pin-myrtle-beach", "lander_targets": ["/myrtle-beach", "/myrtle-beach-oceanfront", "/myrtle-beach-for-families"] },
+    { "id": "232287361969973924", "name": "Branson Family Getaways", "slug": "branson-family-getaways", "wave": 3, "utm_campaign": "pin-branson", "lander_targets": ["/branson", "/branson-for-families"] },
+    { "id": "232287361969973929", "name": "Timeshare Preview & Resort Getaway Deals", "slug": "timeshare-preview-resort-getaway-deals", "wave": 2, "utm_campaign": "pin-timeshare-preview", "lander_targets": ["/timeshare-presentation-deals"] },
+    { "id": "232287361969973935", "name": "Vacation Deals Under $100", "slug": "vacation-deals-under-100", "wave": 2, "utm_campaign": "pin-under-100", "lander_targets": ["/deals-under-100"] },
+    { "id": "232287361969973940", "name": "Family Vacation Deals on a Budget", "slug": "family-vacation-deals-on-a-budget", "wave": 2, "utm_campaign": "pin-family", "lander_targets": ["/orlando-for-families", "/myrtle-beach-for-families", "/branson-for-families"] },
+    { "id": "232287361969973943", "name": "Couples & Honeymoon Getaway Deals", "slug": "couples-honeymoon-getaway-deals", "wave": 2, "utm_campaign": "pin-couples", "lander_targets": ["/cancun-honeymoon"] }
+  ]
+}

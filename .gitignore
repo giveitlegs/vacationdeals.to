@@ -32,6 +32,9 @@ redeploy.py
 ssl_retry.py
 *.png
 
+# Pinterest 100-pin library (large GIFs — posted via browser/Blotato, not served from site)
+research/pinterest/library/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
