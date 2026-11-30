@@ -1,0 +1,47 @@
+{
+  "_comment": "Warm-up posting queue + ledger for @myvacationdeals. During the ~2-week warm-up, Blotato refuses automated posting and Pinterest's pin-builder won't drive via browser automation, so pins are posted MANUALLY (lowest ban risk). The pinterest-warmup skill reads this file, shows which pin(s) are due today per the cadence ramp, opens the GIF, prints the copy, and marks posted after the owner confirms. Once the account hits ~100 monthly views, reconnect Blotato and switch to auto-scheduling the full 100-pin library (research/pinterest/pin_plan.json + library/).",
+  "config": {
+    "account": "myvacationdeals",
+    "blotato_account_id": "11820",
+    "started": null,
+    "timezone": "America/New_York",
+    "cadence_ramp": [
+      { "through_day": 7,  "per_day": 1 },
+      { "through_day": 14, "per_day": 2 },
+      { "through_day": 999, "per_day": 3 }
+    ],
+    "spacing_hours_min": 2,
+    "blotato_reconnect_trigger": "~100 monthly views — then reconnect Blotato and auto-schedule the rest of the library via blotato_create_post (boardId from boards.json)."
+  },
+  "posted": [],
+  "queue": [
+    {
+      "pin_id": "cancun-neon-ai-5nt-01",
+      "gif": "research/pinterest/cancun-neon-pin.gif",
+      "board": "Cancún & Riviera Maya Vacation Deals",
+      "title": "Cancún All-Inclusive Vacation Deal — 5 Nights from $799",
+      "description": "Cheap all-inclusive Cancún getaway — 5 nights beachfront from $799. Live price inside, tap to see the deal. #vacationdeals #cancun #allinclusive",
+      "alt_text": "Retro synthwave travel poster for a Cancún all-inclusive vacation, 5 nights from $799, with a see the deal button.",
+      "link": "https://vacationdeals.to/cancun-all-inclusive?utm_source=pinterest&utm_medium=social&utm_campaign=pin-cancun&utm_content=cancun-neon-ai-5nt-01&utm_term=all-inclusive"
+    },
+    {
+      "pin_id": "orlando-neon-tp-4nt-01",
+      "gif": "research/pinterest/orlando-neon-pin.gif",
+      "board": "Orlando & Disney-Area Vacation Deals",
+      "title": "Orlando Theme-Park Vacation Deal — 4 Nights from $149",
+      "description": "Orlando resort getaway near the parks — 4 nights from $149. Prices update live, tap to see today's deal. #orlando #vacationdeals #familytravel",
+      "alt_text": "Retro synthwave travel poster for an Orlando theme-park-area vacation, 4 nights from $149, with a see the deal button.",
+      "link": "https://vacationdeals.to/orlando?utm_source=pinterest&utm_medium=social&utm_campaign=pin-orlando&utm_content=orlando-neon-tp-4nt-01&utm_term=theme-park"
+    },
+    {
+      "pin_id": "vegas-fire-strip-3nt-01",
+      "gif": "research/pinterest/vegas-fire-pin.gif",
+      "board": "Las Vegas Getaway Deals",
+      "title": "Las Vegas Strip Getaway Deal — 3 Nights from $199",
+      "description": "Cheap Las Vegas Strip getaway — 3 nights from $199. Live price, book-ready. Tap the pin to see the deal. #lasvegas #vacationdeals #vegasstrip",
+      "alt_text": "Retro synthwave travel poster for a Las Vegas 3-night Strip getaway from $199, with a see the deal button.",
+      "link": "https://vacationdeals.to/las-vegas?utm_source=pinterest&utm_medium=social&utm_campaign=pin-las-vegas&utm_content=vegas-fire-strip-3nt-01&utm_term=strip-getaway"
+    }
+  ],
+  "_next": "After these 3, extend `queue` from research/pinterest/pin_plan.json (Wave-1 destinations first: Orlando, Cancún, Vegas, then the all-inclusive/under-100 theme pins, then Gatlinburg/Myrtle/Branson), pulling each row's gif from research/pinterest/library/<gif_filename>."
+}
