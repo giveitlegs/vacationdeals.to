@@ -3,17 +3,32 @@
   "config": {
     "account": "myvacationdeals",
     "blotato_account_id": "11820",
-    "started": null,
+    "started": "2026-11-30",
     "timezone": "America/New_York",
     "cadence_ramp": [
-      { "through_day": 7,  "per_day": 1 },
-      { "through_day": 14, "per_day": 2 },
-      { "through_day": 999, "per_day": 3 }
+      {
+        "through_day": 7,
+        "per_day": 1
+      },
+      {
+        "through_day": 14,
+        "per_day": 2
+      },
+      {
+        "through_day": 999,
+        "per_day": 3
+      }
     ],
     "spacing_hours_min": 2,
     "blotato_reconnect_trigger": "~100 monthly views — then reconnect Blotato and auto-schedule the rest of the library via blotato_create_post (boardId from boards.json)."
   },
-  "posted": [],
+  "posted": [
+    {
+      "pin_id": "cancun-neon-ai-5nt-01",
+      "posted_at": "2026-11-30T19:42:43-05:00",
+      "pin_url": "https://www.pinterest.com/pin/232287293277924009/"
+    }
+  ],
   "queue": [
     {
       "pin_id": "cancun-neon-ai-5nt-01",
