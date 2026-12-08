@@ -101,7 +101,7 @@ export function ReplyButton({ id, email }: { id: number; email: string }) {
         <div className="fixed inset-0 z-[9000] flex items-center justify-center bg-black/60 p-4" onClick={() => !sending && setOpen(false)}>
           <div className="w-full max-w-lg rounded-xl bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
             <h3 className="mb-1 text-lg font-bold text-gray-900">Reply to {email}</h3>
-            <p className="mb-4 text-xs text-gray-500">Sends from contact@vacationdeals.to · logged to this lead&apos;s thread · status → replied.</p>
+            <p className="mb-4 text-xs text-gray-500">Sends from hello@vacationdeals.to · logged to this lead&apos;s thread · status → replied.</p>
             <label className="mb-1 block text-xs font-semibold text-gray-600">Subject</label>
             <input value={subject} onChange={(e) => setSubject(e.target.value)} className="mb-3 w-full rounded border border-gray-300 px-3 py-2 text-sm" />
             <label className="mb-1 block text-xs font-semibold text-gray-600">Message</label>

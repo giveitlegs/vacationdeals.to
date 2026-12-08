@@ -5,7 +5,7 @@ import { sendEmail } from "@/lib/email/client";
 
 /**
  * POST /api/admin/leads — inbox actions on a lead submission:
- *   { action: "reply", id, subject, body }  → email the lead from contact@, log the
+ *   { action: "reply", id, subject, body }  → email the lead from hello@, log the
  *       reply in lead_responses, flip status to "replied".
  *   { action: "status", id, value }         → set status (new|contacted|replied|closed).
  *
@@ -13,8 +13,8 @@ import { sendEmail } from "@/lib/email/client";
  * The listing itself is read by the /admin/leads server component (no GET here).
  */
 
-const FROM = process.env.LEADS_FROM || "VacationDeals.to <contact@vacationdeals.to>";
-const REPLY_TO = process.env.LEADS_REPLY_TO || "contact@vacationdeals.to";
+const FROM = process.env.LEADS_FROM || "VacationDeals.to <hello@vacationdeals.to>";
+const REPLY_TO = process.env.LEADS_REPLY_TO || "hello@vacationdeals.to";
 const STATUSES = ["new", "contacted", "replied", "closed"];
 
 function escapeHtml(s: string): string {
