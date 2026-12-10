@@ -128,16 +128,28 @@ if [ "${SECRETS_FOUND}" = "1" ]; then
 fi
 
 # ── 5. Commit + push ──
+# Force-add the crown-jewel DB dumps: the project .gitignore rides into the
+# mirror via `git archive` (it ignores backups/), so a plain `git add -A` would
+# silently SKIP the copied dumps — the whole point of this private mirror. -f
+# overrides the inherited ignore rule so the price-history dumps actually get
+# committed + pushed offsite. (NOTE: reports/sf-crawls is deliberately NOT
+# force-added — it is ~0.5 GB of competitor crawl data, not crown-jewel, and
+# bloats the push past what HTTPS can reliably send. Keep this commit small.)
+git add -f backups/db 2>/dev/null || true
 if [ -n "$(git status --porcelain)" ]; then
   git add -A
   git -c user.email="backup@local" -c user.name="VacationDeals Backup" \
     commit -q -m "Backup ${TIMESTAMP}" 2>/dev/null || true
 
-  if git push origin HEAD --force-with-lease 2>&1 | tail -3; then
+  # Check git push's OWN exit code, not the pipeline's. Piping into `tail`
+  # masks git's status (the pipeline exits with tail's 0), which once made a
+  # failed, disconnected push report a false "✅ pushed". PIPESTATUS[0] is git's.
+  git push origin HEAD --force-with-lease 2>&1 | tail -5
+  if [ "${PIPESTATUS[0]}" -eq 0 ]; then
     SIZE=$(du -sh --exclude=.git . 2>/dev/null | cut -f1)
     echo "✅ Backup pushed (${SIZE}) to private repo"
   else
-    echo "⚠️  Push failed; committed locally. Retry later or check creds."
+    echo "❌ Push FAILED (git exit ${PIPESTATUS[0]}); committed locally only. Check size/creds/network."
   fi
 else
   echo "No changes since last backup."
